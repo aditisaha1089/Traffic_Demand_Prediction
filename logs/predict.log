@@ -1,0 +1,33 @@
+2026-06-05 16:14:19 | INFO     | predict | ============================================================
+2026-06-05 16:14:19 | INFO     | predict | TRAFFIC DEMAND PREDICTION — INFERENCE PIPELINE
+2026-06-05 16:14:19 | INFO     | predict | ============================================================
+2026-06-05 16:14:19 | INFO     | predict | Loading trained artifacts...
+2026-06-05 16:14:19 | INFO     | predict | Model loaded ← D:\CODING\AI-ML projects\traffic_demand_prediction\models\lgbm_model.pkl
+2026-06-05 16:14:20 | INFO     | predict | Model loaded ← D:\CODING\AI-ML projects\traffic_demand_prediction\models\xgb_model.pkl
+2026-06-05 16:14:20 | INFO     | predict | Model loaded ← D:\CODING\AI-ML projects\traffic_demand_prediction\models\ensemble_weights.pkl
+2026-06-05 16:14:21 | INFO     | predict | Ensemble weights: LGBM=0.7, XGB=0.3
+2026-06-05 16:14:21 | INFO     | predict | [TIMER] Loading artifacts completed in 1.32s
+2026-06-05 16:14:21 | INFO     | predict | Test data shape: (41778, 10)
+2026-06-05 16:14:21 | INFO     | predict | [TIMER] Loading test data completed in 0.30s
+2026-06-05 16:14:27 | INFO     | predict | X_test shape: (41778, 54)
+2026-06-05 16:14:27 | INFO     | predict | [TIMER] Transforming test features completed in 5.77s
+2026-06-05 16:14:27 | INFO     | predict | Generating LightGBM predictions...
+2026-06-05 16:14:28 | INFO     | predict | Generating XGBoost predictions...
+2026-06-05 16:14:28 | INFO     | predict | Prediction stats | min=0.0000 | max=1.0000 | mean=0.1271 | std=0.1681
+2026-06-05 16:14:28 | INFO     | predict | [TIMER] Generating predictions completed in 1.50s
+2026-06-05 16:14:28 | INFO     | predict | Sample submission shape: (5, 2)
+2026-06-05 16:14:28 | INFO     | predict | Our submission shape:    (41778, 2)
+2026-06-05 16:14:28 | INFO     | predict | Submission saved → D:\CODING\AI-ML projects\traffic_demand_prediction\outputs\submission.csv
+2026-06-05 16:14:28 | INFO     | predict | Preview:
+   Index    demand
+0      0  0.094665
+1      1  0.091645
+2      2  0.090980
+3      3  0.072547
+4      4  0.110080
+2026-06-05 16:14:28 | INFO     | predict | [TIMER] Saving submission completed in 0.10s
+2026-06-05 16:14:28 | INFO     | predict | 
+============================================================
+2026-06-05 16:14:28 | INFO     | predict | INFERENCE COMPLETE
+2026-06-05 16:14:28 | INFO     | predict | Submission saved to: D:\CODING\AI-ML projects\traffic_demand_prediction\outputs\submission.csv
+2026-06-05 16:14:28 | INFO     | predict | ============================================================
